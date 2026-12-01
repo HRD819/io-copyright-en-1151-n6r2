@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.qa/
+converted-jpg/
+交接記錄檔.md
+*.log
+*.tar.gz
+*.zip
