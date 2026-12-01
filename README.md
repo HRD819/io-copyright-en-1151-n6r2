@@ -15,7 +15,7 @@
 - `content/gallery.json`：標題、作業說明、編號和 PDF Drive ID 的對應，以及版權頁所在的 PDF 頁數。
 - `previews/`：頁面所用的小尺寸 JPG 縮圖，建置時複製到 `dist/assets/`。
 - `converted-jpg/`：供教師使用的完整尺寸 JPG，本機保存，不上傳 GitHub。
-- `.qa/source-pdf/`：轉檔用的原始 PDF，本機保存，不上傳 GitHub。原檔來源是使用者提供的「英文版權頁」Google Drive 資料夾。
+- `.qa/source-pdf/`：轉檔時暫存的 PDF，不上傳 GitHub；轉檔完成後可刪除，日後重新轉檔須先從使用者提供的「英文版權頁」Google Drive 資料夾重新取得原檔。
 - `scripts/make_previews.py`：從各 PDF 第 3 頁轉出 JPG。編號 1–6 的掃描跨兩頁，僅保留左側版權頁；其他編號保留整頁。原始 PDF 不會被修改。
 - `scripts/build.mjs`：產生 `dist/`；請勿直接修改產物。
 
